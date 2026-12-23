@@ -1,5 +1,7 @@
 <div align="center">
 
+<img alt="" src="docs/images/icon.png" width="112">
+
 # Disk Lens
 
 **Veja para onde foi o espaço do seu Mac e limpe sem perder trabalho.**
@@ -10,6 +12,7 @@ Aplicativo nativo de macOS, feito para quem programa: entende Xcode, Gradle, npm
 ![Swift 6](https://img.shields.io/badge/Swift-6-f05138?logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-nativo-4c6a1a)
 ![Sem dependências](https://img.shields.io/badge/depend%C3%AAncias-0-4c6a1a)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-4c6a1a)](LICENSE)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/overview-dark.png">
@@ -137,6 +140,6 @@ Achou um jeito de o Disk Lens apagar o que não devia? [Abra uma issue](https://
 
 ## Licença e créditos
 
-O código ainda não tem uma licença de código aberto: você pode ler e compilar para uso próprio, mas os direitos seguem reservados.
+O código está sob a [licença MIT](LICENSE): use, mude e distribua, mantendo o aviso de copyright.
 
-As fontes [DM Sans](https://github.com/googlefonts/dm-fonts) e [Plus Jakarta Sans](https://github.com/tokotype/PlusJakartaSans) são distribuídas sob a SIL Open Font License 1.1, com o texto em `Support/Fonts`. O visual segue os tokens do MeoBonsai.
+As fontes [DM Sans](https://github.com/googlefonts/dm-fonts) e [Plus Jakarta Sans](https://github.com/tokotype/PlusJakartaSans) não entram na licença MIT: seguem a SIL Open Font License 1.1, com o texto em `Support/Fonts`. O visual segue os tokens do MeoBonsai.
