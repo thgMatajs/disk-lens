@@ -49,7 +49,7 @@ private struct Sidebar: View {
     var body: some View {
         VStack(alignment: .leading, spacing: Spacing.xs) {
             HStack(spacing: Spacing.sm) {
-                Image(systemName: "leaf.circle.fill").font(.system(size: 22)).foregroundStyle(palette.primary).accessibilityHidden(true)
+                BrandMark().fill(palette.primary).frame(width: 24, height: 24).accessibilityHidden(true)
                 Text("Disk Lens").font(.section)
             }
             .padding(.horizontal, Spacing.md)
@@ -114,7 +114,7 @@ private struct WelcomeView: View {
 
     var body: some View {
         VStack(spacing: Spacing.xl) {
-            Image(systemName: "leaf.circle.fill").font(.system(size: 56)).foregroundStyle(palette.primary).accessibilityHidden(true)
+            BrandMark().fill(palette.primary).frame(width: 62, height: 62).accessibilityHidden(true)
             Text("Veja para onde foi o seu disco").font(.pageTitle)
             Text("A varredura só lê. Nada é apagado sem você conferir a lista e confirmar.")
                 .foregroundStyle(palette.inkMuted)
